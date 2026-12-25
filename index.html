@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>左左的航 · 输入法展示</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#17305e;
+background:#dceffc;background-image:radial-gradient(#ffffff90 3px,transparent 4px),radial-gradient(#ffb7d580 3px,transparent 4px);
+background-size:46px 46px,64px 64px;background-position:0 0,22px 30px}
+header{text-align:center;padding:44px 16px 26px;margin:18px;border:3px dashed #93c5fd;border-radius:36px;background:#fff8ec;
+background-image:radial-gradient(circle at 12% 20%,#ffd6e8 0 60px,transparent 61px),radial-gradient(circle at 88% 15%,#bfdbfe 0 80px,transparent 81px),radial-gradient(circle at 85% 90%,#ffd6e8 0 55px,transparent 56px),radial-gradient(circle at 8% 88%,#bfdbfe 0 65px,transparent 66px)}
+.badge{display:inline-block;background:#fff;border-radius:999px;padding:6px 18px;color:#2563eb;font-weight:700}
+h1{font-size:44px;margin:14px 0 6px}h1 span{color:#2563eb}
+.sub{color:#db2777;font-weight:700}
+.dl{display:inline-block;margin-top:14px;background:#2563eb;color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:700}
+nav{text-align:center;padding:6px}nav a{margin:0 10px;color:#1e40af;font-weight:700;text-decoration:none}
+main{max-width:1100px;margin:auto;padding:16px}
+.tools{text-align:center;margin:14px}.tools input{padding:11px 18px;border-radius:999px;border:2px solid #93c5fd;width:min(420px,90%);font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border-radius:24px;padding:14px;text-align:center;box-shadow:0 4px 18px #2563eb22}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;cursor:zoom-in;background:#eef6ff}
+.card h3{margin:10px 0 2px}.card p{margin:2px 0 10px;color:#64748b;font-size:14px}
+.tag{background:#ffe4f1;color:#db2777;font-size:12px;padding:2px 8px;border-radius:999px}
+.btn{display:inline-block;background:#eff6ff;color:#2563eb;border:2px solid #bfdbfe;text-decoration:none;padding:8px 20px;border-radius:999px;font-weight:700}
+h2{text-align:center;font-size:30px;margin:44px 0 16px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.mgrid img{width:100%;border-radius:20px;border:6px solid #fff;box-shadow:0 4px 18px #2563eb22;cursor:zoom-in}
+.panel{background:#fff;border-radius:24px;padding:22px;text-align:center;margin:18px 0;box-shadow:0 4px 18px #2563eb22}
+.panel a.big{display:inline-block;background:#db2777;color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:700;margin:6px}
+footer{text-align:center;color:#64748b;padding:30px}
+#lb{position:fixed;inset:0;background:#0f2040e6;display:none;align-items:center;justify-content:center;z-index:9}
+#lb img{max-width:92vw;max-height:86vh;border-radius:16px}
+#lb button{position:absolute;background:#fff;border:0;border-radius:999px;width:46px;height:46px;font-size:22px;cursor:pointer}
+#prev{left:14px}#next{right:14px}#close{top:16px;right:16px}
+</style></head><body>
+<header><div class="badge">♥ LEFT · 0522 ♥</div>
+<h1>左左的航 · <span>输入法展示</span></h1>
+<div class="sub">31 款电脑皮肤 · 手机输入法 · 投票选最喜欢</div>
+<a class="dl" href="zuo-31.zip" download>下载全部 31 款 (.zip)</a></header>
+<nav><a href="#pc">电脑输入法</a><a href="#mobile">手机输入法</a><a href="#join">投票 · 返图 · 建议</a></nav>
+<main>
+<section id="pc"><div class="tools"><input id="q" placeholder="搜编号，如 5 或 左左的航5" oninput="filter()"></div>
+<div class="grid" id="grid"><article class="card" data-name="左左的航1 1">
+<img src="p1.jpg" alt="左左的航1" loading="lazy" onclick="openLB(0)">
+<h3>左左的航1</h3><p>2026-12-25 · 146 KB</p>
+<a class="btn" href="zuo1.ssf" download="左左的航1.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航2 2">
+<img src="p2.jpg" alt="左左的航2" loading="lazy" onclick="openLB(1)">
+<h3>左左的航2</h3><p>2026-10-31 · 158 KB</p>
+<a class="btn" href="zuo2.ssf" download="左左的航2.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航3 3">
+<img src="p3.jpg" alt="左左的航3" loading="lazy" onclick="openLB(2)">
+<h3>左左的航3</h3><p>2026-10-30 · 134 KB</p>
+<a class="btn" href="zuo3.ssf" download="左左的航3.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航4 4">
+<img src="p4.jpg" alt="左左的航4" loading="lazy" onclick="openLB(3)">
+<h3>左左的航4</h3><p>2026-05-26 · 133 KB</p>
+<a class="btn" href="zuo4.ssf" download="左左的航4.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航5 5">
+<img src="p5.jpg" alt="左左的航5" loading="lazy" onclick="openLB(4)">
+<h3>左左的航5</h3><p>2026-05-20 · 126 KB</p>
+<a class="btn" href="zuo5.ssf" download="左左的航5.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航6 6">
+<img src="p6.jpg" alt="左左的航6" loading="lazy" onclick="openLB(5)">
+<h3>左左的航6</h3><p>2026-05-07 · 122 KB</p>
+<a class="btn" href="zuo6.ssf" download="左左的航6.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航7 7">
+<img src="p7.jpg" alt="左左的航7" loading="lazy" onclick="openLB(6)">
+<h3>左左的航7</h3><p>2026-03-17 · 194 KB</p>
+<a class="btn" href="zuo7.ssf" download="左左的航7.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航8 8">
+<img src="p8.jpg" alt="左左的航8" loading="lazy" onclick="openLB(7)">
+<h3>左左的航8</h3><p>2025-12-24 · 251 KB</p>
+<a class="btn" href="zuo8.ssf" download="左左的航8.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航9 9">
+<img src="p9.jpg" alt="左左的航9" loading="lazy" onclick="openLB(8)">
+<h3>左左的航9</h3><p>2025-12-21 · 226 KB</p>
+<a class="btn" href="zuo9.ssf" download="左左的航9.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航10 10">
+<img src="p10.jpg" alt="左左的航10" loading="lazy" onclick="openLB(9)">
+<h3>左左的航10</h3><p>2025-11-27 · 177 KB</p>
+<a class="btn" href="zuo10.ssf" download="左左的航10.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航11 11">
+<img src="p11.jpg" alt="左左的航11" loading="lazy" onclick="openLB(10)">
+<h3>左左的航11</h3><p>2025-11-12 · 198 KB</p>
+<a class="btn" href="zuo11.ssf" download="左左的航11.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航12 12">
+<img src="p12.jpg" alt="左左的航12" loading="lazy" onclick="openLB(11)">
+<h3>左左的航12</h3><p>2025-10-31 · 182 KB</p>
+<a class="btn" href="zuo12.ssf" download="左左的航12.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航13 13">
+<img src="p13.jpg" alt="左左的航13" loading="lazy" onclick="openLB(12)">
+<h3>左左的航13</h3><p>2025-10-31 · 267 KB</p>
+<a class="btn" href="zuo13.ssf" download="左左的航13.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航14 14">
+<img src="p14.jpg" alt="左左的航14" loading="lazy" onclick="openLB(13)">
+<h3>左左的航14</h3><p>2025-10-31 · 115 KB</p>
+<a class="btn" href="zuo14.ssf" download="左左的航14.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航15 15">
+<img src="p15.jpg" alt="左左的航15" loading="lazy" onclick="openLB(14)">
+<h3>左左的航15</h3><p>2025-10-31 · 192 KB</p>
+<a class="btn" href="zuo15.ssf" download="左左的航15.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航16 16">
+<img src="p16.jpg" alt="左左的航16" loading="lazy" onclick="openLB(15)">
+<h3>左左的航16</h3><p>2025-10-29 · 248 KB</p>
+<a class="btn" href="zuo16.ssf" download="左左的航16.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航17 17">
+<img src="p17.jpg" alt="左左的航17" loading="lazy" onclick="openLB(16)">
+<h3>左左的航17</h3><p>2025-10-11 · 329 KB</p>
+<a class="btn" href="zuo17.ssf" download="左左的航17.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航18 18">
+<img src="p18.jpg" alt="左左的航18" loading="lazy" onclick="openLB(17)">
+<h3>左左的航18</h3><p>2025-10-11 · 230 KB</p>
+<a class="btn" href="zuo18.ssf" download="左左的航18.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航19 19">
+<img src="p19.jpg" alt="左左的航19" loading="lazy" onclick="openLB(18)">
+<h3>左左的航19</h3><p>2025-10-10 · 132 KB</p>
+<a class="btn" href="zuo19.ssf" download="左左的航19.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航20 20">
+<img src="p20.jpg" alt="左左的航20" loading="lazy" onclick="openLB(19)">
+<h3>左左的航20</h3><p>2025-09-24 · 365 KB</p>
+<a class="btn" href="zuo20.ssf" download="左左的航20.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航21 21">
+<img src="p21.jpg" alt="左左的航21" loading="lazy" onclick="openLB(20)">
+<h3>左左的航21</h3><p>2025-09-15 · 283 KB</p>
+<a class="btn" href="zuo21.ssf" download="左左的航21.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航22 22">
+<img src="p22.jpg" alt="左左的航22" loading="lazy" onclick="openLB(21)">
+<h3>左左的航22</h3><p>2025-07-26 · 190 KB</p>
+<a class="btn" href="zuo22.ssf" download="左左的航22.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航23 23">
+<img src="p23.jpg" alt="左左的航23" loading="lazy" onclick="openLB(22)">
+<h3>左左的航23</h3><p>2025-06-10 · 1275 KB</p>
+<a class="btn" href="zuo23.ssf" download="左左的航23.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航24 24">
+<img src="p24.jpg" alt="左左的航24" loading="lazy" onclick="openLB(23)">
+<h3>左左的航24</h3><p>2025-05-21 · 100 KB</p>
+<a class="btn" href="zuo24.ssf" download="左左的航24.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航25 25">
+<img src="p25.jpg" alt="左左的航25" loading="lazy" onclick="openLB(24)">
+<h3>左左的航25</h3><p>2025-05-19 · 351 KB</p>
+<a class="btn" href="zuo25.ssf" download="左左的航25.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航26 26">
+<img src="p26.jpg" alt="左左的航26" loading="lazy" onclick="openLB(25)">
+<h3>左左的航26</h3><p>2025-05-19 · 334 KB</p>
+<a class="btn" href="zuo26.ssf" download="左左的航26.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航27 27">
+<img src="p27.jpg" alt="左左的航27" loading="lazy" onclick="openLB(26)">
+<h3>左左的航27 <span class="tag">皮肤图</span></h3><p>2025-05-19 · 127 KB</p>
+<a class="btn" href="zuo27.ssf" download="左左的航27.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航28 28">
+<img src="p28.jpg" alt="左左的航28" loading="lazy" onclick="openLB(27)">
+<h3>左左的航28</h3><p>2025-05-18 · 139 KB</p>
+<a class="btn" href="zuo28.ssf" download="左左的航28.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航29 29">
+<img src="p29.jpg" alt="左左的航29" loading="lazy" onclick="openLB(28)">
+<h3>左左的航29</h3><p>2025-05-16 · 91 KB</p>
+<a class="btn" href="zuo29.ssf" download="左左的航29.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航30 30">
+<img src="p30.jpg" alt="左左的航30" loading="lazy" onclick="openLB(29)">
+<h3>左左的航30</h3><p>2025-03-20 · 287 KB</p>
+<a class="btn" href="zuo30.ssf" download="左左的航30.ssf">保存 .ssf</a></article>
+<article class="card" data-name="左左的航31 31">
+<img src="p31.jpg" alt="左左的航31" loading="lazy" onclick="openLB(30)">
+<h3>左左的航31 <span class="tag">皮肤图</span></h3><p>2025-03-19 · 98 KB</p>
+<a class="btn" href="zuo31.ssf" download="左左的航31.ssf">保存 .ssf</a></article></div></section>
+<section id="mobile"><h2>♡ 手机输入法 ♡</h2>
+<div class="mgrid">
+<img src="m1.jpg" onclick="openLB(31)"><img src="m2.jpg" onclick="openLB(32)">
+<img src="m3.jpg" onclick="openLB(33)"><img src="m4.jpg" onclick="openLB(34)"></div>
+<div class="panel"><p>手机输入法文件在百度网盘（.bds 等 2 个文件）</p>
+<a class="big" href="https://pan.baidu.com/s/1o6PzGT8Cyq13XjPikne6vQ?pwd=nMDs" target="_blank" rel="noopener">去百度网盘获取</a>
+<p>提取码：<b>nMDs</b></p></div></section>
+<section id="join"><h2>♡ 投票 · 返图 · 建议 ♡</h2>
+<div class="panel"><p id="joinText">投票、返图和意见建议入口准备中，马上开放。</p>
+<div id="joinBtns"></div></div></section>
+</main><footer>左左的航 · LEFT 0522 ♡</footer>
+<div id="lb"><button id="close" onclick="closeLB()">×</button><button id="prev" onclick="step(-1)">‹</button>
+<img id="lbimg"><button id="next" onclick="step(1)">›</button></div>
+<script>
+var imgs=[];for(var i=1;i<=31;i++)imgs.push('p'+i+'.jpg');
+for(var j=1;j<=4;j++)imgs.push('m'+j+'.jpg');
+var cur=0;
+function openLB(i){cur=i;show();document.getElementById('lb').style.display='flex'}
+function closeLB(){document.getElementById('lb').style.display='none'}
+function step(d){cur=(cur+d+imgs.length)%imgs.length;show()}
+function show(){document.getElementById('lbimg').src=imgs[cur]}
+document.getElementById('lb').addEventListener('click',function(e){if(e.target.id=='lb')closeLB()});
+function filter(){var q=document.getElementById('q').value.trim();
+document.querySelectorAll('.card').forEach(function(c){
+c.style.display=(!q||c.dataset.name.indexOf(q)>-1)?'':'none'})}
+</script></body></html>
